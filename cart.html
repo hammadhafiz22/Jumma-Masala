@@ -1,0 +1,40 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spices Cart Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="cart.css">
+  </head>
+  <body>
+
+    <!-- Main Cart Section -->
+    <main class="container">
+      <!-- Cart Items -->
+      <section class="cart-items" id="cart-items">
+        <h2>Your Cart</h2>
+        <div id="empty-cart" class="empty-cart">
+          <p>Your cart is empty</p>
+          <button onclick="continueShopping()">Continue Shopping</button>
+        </div>
+      </section>
+
+      <!-- Cart Summary -->
+      <aside class="cart-summary" id="cart-summary">
+        <h3>Cart Summary</h3>
+        <div class="summary-details">
+          <p>Subtotal: <span id="subtotal">PKR 0</span></p>
+          <p>Shipping: <span class="green">Free</span></p>
+          <p>Tax (18%): <span id="tax">PKR 0</span></p>
+          <hr>
+          <p class="total">Total: <span id="total">PKR 0</span></p>
+        </div>
+        <button onclick="checkout()">Proceed to Checkout</button>
+      </aside>
+    </main>
+
+    <script src="cart.js"></script>
+  </body>
+  </html>
